@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelly Jungle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg class="svg-defs" aria-hidden="true">
+        <symbol id="leaf" viewBox="0 0 100 160">
+            <path d="M50 0 C95 25 105 95 50 160 C-5 95 5 25 50 0 Z"/>
+            <path d="M50 10 L50 150" class="leaf-vein"/>
+            <path d="M50 50 L22 32 M50 75 L15 58 M50 100 L22 88 M50 50 L78 32 M50 75 L85 58 M50 100 L78 88" class="leaf-vein"/>
+        </symbol>
+    
+        <symbol id="flower" viewBox="-12 -12 124 124">
+            <defs>
+                <radialGradient id="flower-throat">
+                    <stop offset="0" stop-color="#5a0030" stop-opacity="0.75"/>
+                    <stop offset="1" stop-color="#5a0030" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+            <g class="petals-outer">
+                <path d="M50 50 C38 46 14 36 12 20 C10 8 20 2 28 5 C31 0 38 -1 42 3 C46 -1 53 0 56 5 C62 3 68 8 66 18 C64 32 58 42 50 50 Z" class="petal" transform="rotate(0 50 50)"/>
+                <path d="M50 50 C38 46 14 36 12 20 C10 8 20 2 28 5 C31 0 38 -1 42 3 C46 -1 53 0 56 5 C62 3 68 8 66 18 C64 32 58 42 50 50 Z" class="petal" transform="rotate(72 50 50)"/>
+                <path d="M50 50 C38 46 14 36 12 20 C10 8 20 2 28 5 C31 0 38 -1 42 3 C46 -1 53 0 56 5 C62 3 68 8 66 18 C64 32 58 42 50 50 Z" class="petal" transform="rotate(144 50 50)"/>
+                <path d="M50 50 C38 46 14 36 12 20 C10 8 20 2 28 5 C31 0 38 -1 42 3 C46 -1 53 0 56 5 C62 3 68 8 66 18 C64 32 58 42 50 50 Z" class="petal" transform="rotate(216 50 50)"/>
+                <path d="M50 50 C38 46 14 36 12 20 C10 8 20 2 28 5 C31 0 38 -1 42 3 C46 -1 53 0 56 5 C62 3 68 8 66 18 C64 32 58 42 50 50 Z" class="petal" transform="rotate(288 50 50)"/>
+            </g>
+            <g class="petal-veins">
+                <path d="M50 48 C42 36 36 24 34 10 M50 48 C40 40 28 30 18 18 M50 48 C46 38 44 26 46 8" transform="rotate(0 50 50)"/>
+                <path d="M50 48 C42 36 36 24 34 10 M50 48 C40 40 28 30 18 18 M50 48 C46 38 44 26 46 8" transform="rotate(72 50 50)"/>
+                <path d="M50 48 C42 36 36 24 34 10 M50 48 C40 40 28 30 18 18 M50 48 C46 38 44 26 46 8" transform="rotate(144 50 50)"/>
+                <path d="M50 48 C42 36 36 24 34 10 M50 48 C40 40 28 30 18 18 M50 48 C46 38 44 26 46 8" transform="rotate(216 50 50)"/>
+                <path d="M50 48 C42 36 36 24 34 10 M50 48 C40 40 28 30 18 18 M50 48 C46 38 44 26 46 8" transform="rotate(288 50 50)"/>
+            </g>
+            <g class="petals-inner">
+                <path d="M50 50 C44 46 33 39 33 30 C33 24 38 22 41 24 C43 21 48 21 50 24 C53 22 57 24 57 29 C57 37 54 44 50 50 Z" class="petal" transform="rotate(36 50 50)"/>
+                <path d="M50 50 C44 46 33 39 33 30 C33 24 38 22 41 24 C43 21 48 21 50 24 C53 22 57 24 57 29 C57 37 54 44 50 50 Z" class="petal" transform="rotate(108 50 50)"/>
+                <path d="M50 50 C44 46 33 39 33 30 C33 24 38 22 41 24 C43 21 48 21 50 24 C53 22 57 24 57 29 C57 37 54 44 50 50 Z" class="petal" transform="rotate(180 50 50)"/>
+                <path d="M50 50 C44 46 33 39 33 30 C33 24 38 22 41 24 C43 21 48 21 50 24 C53 22 57 24 57 29 C57 37 54 44 50 50 Z" class="petal" transform="rotate(252 50 50)"/>
+                <path d="M50 50 C44 46 33 39 33 30 C33 24 38 22 41 24 C43 21 48 21 50 24 C53 22 57 24 57 29 C57 37 54 44 50 50 Z" class="petal" transform="rotate(324 50 50)"/>
+            </g>
+            <circle cx="50" cy="50" r="16" fill="url(#flower-throat)"/>
+            <g class="stamens">
+                <path d="M50 50 C54 40 60 30 70 20"/>
+                <circle cx="70" cy="20" r="3"/><circle cx="66" cy="22" r="2"/><circle cx="72" cy="24" r="2"/>
+                <circle cx="64" cy="27" r="1.8"/><circle cx="68" cy="29" r="1.8"/><circle cx="74" cy="18" r="2"/>
+            </g>
+        </symbol>
+
+        <symbol id="butterfly" viewBox="0 0 100 80">
+            <g class="wings">
+                <path d="M48 38 C32 4 6 -2 4 16 C2 32 24 40 48 40 Z" class="wing-top"/>
+                <path d="M48 42 C28 44 10 58 19 71 C28 82 45 64 48 46 Z" class="wing-bottom"/>
+                <path d="M52 38 C68 4 94 -2 96 16 C98 32 76 40 52 40 Z" class="wing-top"/>
+                <path d="M52 42 C72 44 90 58 81 71 C72 82 55 64 52 46 Z" class="wing-bottom"/>
+                <circle cx="20" cy="17" r="5" class="wing-spot"/><circle cx="80" cy="17" r="5" class="wing-spot"/>
+                <circle cx="27" cy="62" r="3.5" class="wing-spot"/><circle cx="73" cy="62" r="3.5" class="wing-spot"/>
+            </g>
+            <ellipse cx="50" cy="42" rx="3" ry="17" class="butterfly-body"/>
+            <path d="M49 26 C46 16 42 12 38 10 M51 26 C54 16 58 12 62 10" class="antennae"/>
+        </symbol>
+    </svg>
+
+    <div class="decor" aria-hidden="true">
+        <svg class="leaf leaf-1"><use href="#leaf"/></svg>
+        <svg class="leaf leaf-2"><use href="#leaf"/></svg>
+        <svg class="leaf leaf-3"><use href="#leaf"/></svg>
+        <svg class="leaf leaf-4"><use href="#leaf"/></svg>
+        <svg class="leaf leaf-5"><use href="#leaf"/></svg>
+        <svg class="leaf leaf-6"><use href="#leaf"/></svg>
+        <svg class="flower flower-1"><use href="#flower"/></svg>
+        <svg class="flower flower-2"><use href="#flower"/></svg>
+        <svg class="flower flower-3"><use href="#flower"/></svg>
+        <svg class="flower flower-4"><use href="#flower"/></svg>
+        <svg class="flower flower-5"><use href="#flower"/></svg>
+
+        <div class="butterfly butterfly-1"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-2"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-3"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-4"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-5"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-6"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-7"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-8"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-9"><svg><use href="#butterfly"/></svg></div>
+        <div class="butterfly butterfly-10"><svg><use href="#butterfly"/></svg></div>
+    </div>
+
+    <header class="site-header">
+        <h1>Welcome to Shelly's Jungle</h1>
+        <p class="subtitle">Click an animal or press its key to hear it 🌺</p>
+    </header>
+
+    <main>
+        <section class="animals" aria-label="Jungle animals">
+
+            <button class="card card--dog" data-key="a" data-key-he="ש" data-sound="sounds/dog.mp3" data-name="Dog">
+                <img src="images/dog.jpg" alt="A black dog smiling on a chair">
+                <span class="key">A</span>
+                <span class="name">Dog</span>
+            </button>
+
+            <button class="card card--lemur" data-key="s" data-key-he="ד" data-sound="sounds/lemur.mp3" data-name="Lemur">
+                <img src="images/lemur.jpg" alt="A ring-tailed lemur sitting in the grass">
+                <span class="key">S</span>
+                <span class="name">Lemur</span>
+            </button>
+
+            <button class="card card--toucan" data-key="d" data-key-he="ג" data-sound="sounds/toucan.mp3" data-name="Toucan">
+                <img src="images/toucan.jpg" alt="A toucan with an orange beak on a rope">
+                <span class="key">D</span>
+                <span class="name">Toucan</span>
+            </button>
+
+            <button class="card card--monkey" data-key="f" data-key-he="כ" data-sound="sounds/monkey.mp3" data-name="Monkey">
+                <img src="images/monkey.jpg" alt="A squirrel monkey hanging from a branch">
+                <span class="key">F</span>
+                <span class="name">Monkey</span>
+            </button>
+
+            <button class="card card--gorilla" data-key="g" data-key-he="ע" data-sound="sounds/gorilla.mp3" data-name="Gorilla">
+                <img src="images/gorilla.jpg" alt="A gorilla sitting among green leaves">
+                <span class="key">G</span>
+                <span class="name">Gorilla</span>
+            </button>
+
+            <button class="card card--leopard" data-key="h" data-key-he="י" data-sound="sounds/leopard.mp3" data-name="Leopard">
+                <img src="images/leopard.jpg" alt="A leopard resting on a tree trunk">
+                <span class="key">H</span>
+                <span class="name">Leopard</span>
+            </button>
+
+            <button class="card card--flamingo" data-key="j" data-key-he="ח" data-sound="sounds/flamingo.mp3" data-name="Flamingo">
+                <img src="images/flamingo.jpg" alt="Pink flamingos walking in the water">
+                <span class="key">J</span>
+                <span class="name">Flamingo</span>
+            </button>
+
+            <button class="card card--peacock" data-key="k" data-key-he="ל" data-sound="sounds/peacock.mp3" data-name="Peacock">
+                <img src="images/peacock.jpg" alt="A peacock with open blue and green feathers">
+                <span class="key">K</span>
+                <span class="name">Peacock</span>
+            </button>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="now-playing" id="now-playing">🎶 The jungle is listening...</p>
+        <button class="music-btn" id="music-btn" aria-label="Toggle background music">🔊 Music on</button>
+    </footer>
+
+    <div class="overlay" id="overlay">
+        <div class="overlay-box">
+            <h2>Shelly's Jungle 🌿</h2>
+            <p>Turn up the volume and step inside</p>
+            <button class="enter-btn" id="enter-btn">Enter the jungle 🦜</button>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="sounds/jungle-music.mp3" loop preload="auto"></audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
